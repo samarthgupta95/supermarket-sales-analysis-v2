@@ -7,15 +7,23 @@ An Excel-based data analysis project that evaluates overall sales performance, p
     supermarket-sales-analysis-v2/
     │
     ├── README.md
-    ├── analysis and dashboard.xlsx
-    ├── dataset.xlsx
-    └── brief.pdf
+    │
+    ├── analysis & dashboard/
+    │   └── analysis and dashboard.xlsx
+    │
+    ├── data/
+    │   └── dataset.xlsx
+    │
+    └── images/
+        ├── db1.png
+        ├── db2.png
+        └── db3.png
 
 ## Project Overview
 
 The objective of this project is to turn a raw sales dataset into an interactive Excel dashboard that helps supermarket management understand which categories and outlets perform best, how sales vary across outlet types, and whether product visibility has any bearing on sales. The dashboard lets management answer these questions without going through the full dataset.
 
-The dataset contains 8,523 item-outlet records across 16 product categories and 10 outlets. The analysis is structured around four business objectives.
+The dataset contains 8,523 item-outlet records across 16 product categories and 10 outlets. The analysis is structured around four business objectives, and screenshots of the final dashboard are included in the Dashboard Preview section below.
 
 ## Business Objectives
 
@@ -49,6 +57,25 @@ The dataset contains 8,523 item-outlet records across 16 product categories and 
 | `dashboard` | KPI cards and charts controlled by four dropdown filters |
 | `insights` | Insights, recommendations, and limitations and biases |
 
+## Dashboard Preview
+
+The `dashboard` sheet has four dropdown filters (Outlet Type, Outlet Location Type, Outlet Size and Item Fat Content) that update every KPI and chart at once. The screenshots below show the dashboard with all filters set to "All".
+
+### Filters and KPI Cards
+Dropdown filters and headline KPIs: total sales, average sales per record, average visibility, number of records, and the share of sales from the top four categories.
+
+![Dashboard filters and KPI cards](images/db1.png)
+
+### Category and Outlet Type Sales
+Sales by product category, the top four categories versus the remaining categories, and sales by outlet type.
+
+![Sales by product category, top 4 vs remaining, and sales by outlet type](images/db2.png)
+
+### Outlet, Visibility, and Sales Distribution
+Low Fat versus Regular sales by outlet, average sales per record by visibility band, the distribution of sales per record, and average sales per record by outlet location type.
+
+![Sales by outlet and fat content, visibility bands, sales distribution, and outlet location type](images/db3.png)
+
 ## Tools & Technologies
 
 - Microsoft Excel
@@ -80,11 +107,11 @@ The dataset contains 8,523 item-outlet records across 16 product categories and 
 
 ## Project Files
 
-| File | Description |
-|---|---|
-| `analysis and dashboard.xlsx` | Excel workbook containing the analysis, interactive dashboard, and insights. |
-| `dataset.xlsx` | Dataset used for the analysis. |
-| `brief.pdf` | Document outlining the project requirements and business objectives. |
+| File | Location | Description |
+|---|---|---|
+| `analysis and dashboard.xlsx` | [`analysis & dashboard/`](analysis%20%26%20dashboard/) | Excel workbook containing the analysis, interactive dashboard, and insights. |
+| `dataset.xlsx` | [`data/`](data/) | Dataset used for the analysis. |
+| `db1.png` to `db3.png` | [`images/`](images/) | Dashboard screenshots used in the Dashboard Preview section. |
 
 ## Business Value
 
